@@ -28,7 +28,7 @@ The list of options are the different experiments available. We describe here op
 
 # Options to run DRILS
 
-In order to run DRILS you need first to compile and package them into a JAR file (see instructions above). Then, you can run them with the following commands:
+This is a test. In order to run DRILS you need first to compile and package them into a JAR file (see instructions above). Then, you can run them with the following commands:
 
 ```
 java -jar <jarfile name> drils  <options omitted>
